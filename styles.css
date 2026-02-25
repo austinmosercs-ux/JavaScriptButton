@@ -1,0 +1,37 @@
+body {
+    text-align: center;
+    padding-top: 80px;
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: #ffffff;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+/* Square div button */
+.button {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    background-color: #e94560;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* Hidden surprise objects */
+.obj_1, .obj_2, .obj_3 {
+    display: flex;
+    font-size: 3rem;
+    margin-top: 10px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
